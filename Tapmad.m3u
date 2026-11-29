@@ -2,20 +2,18 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-11-29 07:10:44 (BD Time)
-#  Channels Count: 4
+#  Last Updated: 2026-11-29 15:18:38 (BD Time)
+#  Channels Count: 3
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 07:00 AM 29-11-2026
+# Last Update: 03:15 PM 29-11-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
-#EXTINF:-1 tvg-id="tapmad-19066" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg" group-title="Cricket", New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 1
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-19066" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg" group-title="Cricket", New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 2
+#EXTINF:-1 tvg-id="tapmad-20137" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948133591020x576.jpg" group-title="Cricket", Australia vs England - 4th T20I - England Tour of Australia 2026 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20137" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948133591020x576.jpg" group-title="Cricket", Australia vs England - 4th T20I - England Tour of Australia 2026 - Server 2
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
-#EXTINF:-1 tvg-id="tapmad-20536" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17958898591020x576.jpg" group-title="Racing", GTWCA - Race 2 - Adelaide, Australia - Race 2 - GT World Challenge EU & Asia 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20539" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17958902481020x576.jpg" group-title="Racing", GT1 Race Club - Race 3 - Adelaide, Australia - Race 3 - GT World Challenge EU & Asia 2026
+#EXTINF:-1 tvg-id="tapmad-20543" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17959022411020x576.jpg" group-title="Cricket", Player Auction - Show - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
