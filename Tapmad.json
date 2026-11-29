@@ -1,50 +1,36 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-11-29 01:53:10 (BD Time)",
-    "channels_count": 6,
+    "last_updated": "2026-11-29 07:10:44 (BD Time)",
+    "channels_count": 4,
     "channels": [
         {
-            "id": "tapmad-20267",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956780201020x576.jpg",
-            "group": "Football",
-            "name": "Al-Ahli vs Al-Taawoun - MATCHDAY 13 - Saudi Pro League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+            "id": "tapmad-19066",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg",
+            "group": "Cricket",
+            "name": "New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 1",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
-            "id": "tapmad-20253",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956806011020x576.jpg",
-            "group": "Football",
-            "name": "Elche vs Atletico Madrid - MATCHDAY 14 - LaLiga 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+            "id": "tapmad-19066",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg",
+            "group": "Cricket",
+            "name": "New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 2",
+            "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
         },
         {
-            "id": "tapmad-19982",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956019711020x576.jpg",
-            "group": "Football",
-            "name": "Le Havre vs Strasbourg - MATCHDAY 12 - French Ligue 1 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+            "id": "tapmad-20536",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17958898591020x576.jpg",
+            "group": "Racing",
+            "name": "GTWCA - Race 2 - Adelaide, Australia - Race 2 - GT World Challenge EU & Asia 2026",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         },
         {
-            "id": "tapmad-19981",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956017261020x576.jpg",
-            "group": "Football",
-            "name": "Nice vs Troyes - MATCHDAY 12 - French Ligue 1 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        },
-        {
-            "id": "tapmad-19980",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17955989301020x576.jpg",
-            "group": "Football",
-            "name": "Le Mans vs LOSC - MATCHDAY 12 - French Ligue 1 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        },
-        {
-            "id": "tapmad-19979",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17955987941020x576.jpg",
-            "group": "Football",
-            "name": "PSG vs Lorient - MATCHDAY 12 - French Ligue 1 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+            "id": "tapmad-20539",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17958902481020x576.jpg",
+            "group": "Racing",
+            "name": "GT1 Race Club - Race 3 - Adelaide, Australia - Race 3 - GT World Challenge EU & Asia 2026",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         }
     ]
 }
