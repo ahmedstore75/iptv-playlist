@@ -1,7 +1,22 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-11-30 15:43:36 (BD Time)",
-    "channels_count": 0,
-    "channels": []
+    "last_updated": "2026-12-01 05:16:18 (BD Time)",
+    "channels_count": 2,
+    "channels": [
+        {
+            "id": "tapmad-19066",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg",
+            "group": "Cricket",
+            "name": "New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 1",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        },
+        {
+            "id": "tapmad-19066",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948150491020x576.jpg",
+            "group": "Cricket",
+            "name": "New Zealand vs India - 2nd Test - India Tour of New Zealand 2026 - Server 2",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        }
+    ]
 }
