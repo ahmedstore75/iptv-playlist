@@ -2,20 +2,22 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-01 18:05:12 (BD Time)
-#  Channels Count: 4
+#  Last Updated: 2026-12-02 17:13:28 (BD Time)
+#  Channels Count: 5
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 06:00 PM 01-12-2026
+# Last Update: 05:00 PM 02-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
-#EXTINF:-1 tvg-id="tapmad-19218" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960269081020x576.jpg" group-title="Cricket", Melbourne Renegades Women vs Brisbane Heat Women - Knockout - Women's Big Bash League 2026
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20444" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956840241020x576.jpg" group-title="Football", FC Pohang Steelers (KOR) vs Shanghai Port FC (CHN) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20439" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956835251020x576.jpg" group-title="Football", Kashiwa Reysol (JPN) vs Cong An Ha Noi FC (VIE) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20434" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956832321020x576.jpg" group-title="Football", Vissel Kobe (JPN) vs Newcastle Jets FC (AUS) - MATCHDAY 6 - AFC Champions League Elite 2026/27
+#EXTINF:-1 tvg-id="tapmad-20138" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948135961020x576.jpg" group-title="Cricket", Australia vs England - 5th T20I - England Tour of Australia 2026 - Server 1
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-20138" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948135961020x576.jpg" group-title="Cricket", Australia vs England - 5th T20I - England Tour of Australia 2026 - Server 2
+https://serieAleague.akamaized.net/hls/live/2107107/tap-BK-PSL-D1-E/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-20552" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960214661020x576.jpg" group-title="Football", FC Seoul (KOR) vs Melbourne Victory FC (AUS) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20547" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960210281020x576.jpg" group-title="Football", The Cong - Viettel FC (VIE) vs Persib Bandung (IDN) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20464" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956955731020x576.jpg" group-title="Football", Jeonbuk Hyundai Motors FC (KOR) vs Gamba Osaka (JPN) - MATCHDAY 6 - AFC Champions League Elite 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
