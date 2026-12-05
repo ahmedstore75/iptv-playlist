@@ -1,57 +1,43 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-05 14:55:36 (BD Time)",
-    "channels_count": 7,
+    "last_updated": "2026-12-05 23:53:12 (BD Time)",
+    "channels_count": 5,
     "channels": [
         {
-            "id": "tapmad-19220",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg",
-            "group": "Cricket",
-            "name": "Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 1",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-            "id": "tapmad-19220",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg",
-            "group": "Cricket",
-            "name": "Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 2",
-            "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
-        },
-        {
-            "id": "tapmad-20381",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963686321020x576.jpg",
+            "id": "tapmad-20743",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg",
             "group": "Football",
-            "name": "Fortis FC Ltd. vs Dhaka Wanderers Club - Round 7 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+            "name": "Rayo Vallecano vs Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 1",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
         },
         {
-            "id": "tapmad-20380",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685641020x576.jpg",
+            "id": "tapmad-20743",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg",
             "group": "Football",
-            "name": "Rahamatgonj MFS vs City Club - Round 7 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        },
-        {
-            "id": "tapmad-20379",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685011020x576.jpg",
-            "group": "Football",
-            "name": "PWD Sports Club vs Fakirerpool Young Mens Club - Round 7 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        },
-        {
-            "id": "tapmad-20378",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963684351020x576.jpg",
-            "group": "Football",
-            "name": "Abahani Ltd. Dhaka vs Bashundhara Kings - Round 7 - Bangladesh Football League 2026/27",
+            "name": "Rayo Vallecano vs Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 2",
             "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         },
         {
-            "id": "tapmad-20377",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963683391020x576.jpg",
+            "id": "tapmad-20653",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961099661020x576.jpg",
             "group": "Football",
-            "name": "Brothers Union Ltd vs Arambagh Krira Shangha - Round 7 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+            "name": "LOSC vs Auxerre - MATCHDAY 13 - French Ligue 1 2026/27 - Server 1",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+            "id": "tapmad-20653",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961099661020x576.jpg",
+            "group": "Football",
+            "name": "LOSC vs Auxerre - MATCHDAY 13 - French Ligue 1 2026/27 - Server 2",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        },
+        {
+            "id": "tapmad-20741",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671971020x576.jpg",
+            "group": "Football",
+            "name": "Villarreal vs Real Sociedad - MATCHDAY 15 - LaLiga 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
         }
     ]
 }
