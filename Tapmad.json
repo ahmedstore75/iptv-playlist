@@ -1,7 +1,43 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-06 13:14:25 (BD Time)",
-    "channels_count": 0,
-    "channels": []
+    "last_updated": "2026-12-06 22:32:24 (BD Time)",
+    "channels_count": 5,
+    "channels": [
+        {
+            "id": "tapmad-20658",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961111551020x576.jpg",
+            "group": "Football",
+            "name": "Troyes vs OL - MATCHDAY 13 - French Ligue 1 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        },
+        {
+            "id": "tapmad-20971",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963881951020x576.jpg",
+            "group": "Football",
+            "name": "AFC Fylde vs Luton Town - 2nd Round - FA Cup 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
+            "id": "tapmad-20972",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963882991020x576.jpg",
+            "group": "Football",
+            "name": "Crewe Alexandra vs Plymouth Argyle - 2nd Round - FA Cup 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+        },
+        {
+            "id": "tapmad-20744",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963674421020x576.jpg",
+            "group": "Football",
+            "name": "Athletic vs Real Madrid - MATCHDAY 15 - LaLiga 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        },
+        {
+            "id": "tapmad-20737",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961282781020x576.jpg",
+            "group": "Horse Riding",
+            "name": "Qualifier Leg - A Coruna (ESP) - Qualifier - Longines FEI Jumping World Cup 2026",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        }
+    ]
 }
