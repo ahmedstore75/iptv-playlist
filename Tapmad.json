@@ -1,7 +1,29 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-07 10:30:08 (BD Time)",
-    "channels_count": 0,
-    "channels": []
+    "last_updated": "2026-12-07 22:09:31 (BD Time)",
+    "channels_count": 3,
+    "channels": [
+        {
+            "id": "tapmad-20474",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961967681020x576.jpg",
+            "group": "Football",
+            "name": "Pakhtakor (UZB) vs Tractor FC (IRN) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        },
+        {
+            "id": "tapmad-20484",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961983861020x576.jpg",
+            "group": "Football",
+            "name": "Al Wasl FC (UAE) vs Al Ittihad Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
+        },
+        {
+            "id": "tapmad-20479",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961979631020x576.jpg",
+            "group": "Football",
+            "name": "Al Qadsiah Club (KSA) vs Al Shamal SC (QAT) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        }
+    ]
 }
