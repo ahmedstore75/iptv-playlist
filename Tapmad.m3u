@@ -2,12 +2,18 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-08 11:21:43 (BD Time)
-#  Channels Count: 0
+#  Last Updated: 2026-12-08 23:05:03 (BD Time)
+#  Channels Count: 3
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 11:15 AM 08-12-2026
+# Last Update: 11:00 PM 08-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
+#EXTINF:-1 tvg-id="tapmad-20592" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg" group-title="Football", Al Shorta (IRQ) vs East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20587" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962827171020x576.jpg" group-title="Football", Al Hussein (JOR) vs Al Seeb Club (OMA) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20504" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962837451020x576.jpg" group-title="Football", Al Gharafa SC (QAT) vs Al Nassr Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
