@@ -1,29 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-08 23:05:03 (BD Time)",
-    "channels_count": 3,
+    "last_updated": "2026-12-09 08:53:07 (BD Time)",
+    "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-20592",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg",
-            "group": "Football",
-            "name": "Al Shorta (IRQ) vs East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-        },
-        {
-            "id": "tapmad-20587",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962827171020x576.jpg",
-            "group": "Football",
-            "name": "Al Hussein (JOR) vs Al Seeb Club (OMA) - MATCHDAY 6 - AFC Champions League Two 2026/27",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        },
-        {
-            "id": "tapmad-20504",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962837451020x576.jpg",
-            "group": "Football",
-            "name": "Al Gharafa SC (QAT) vs Al Nassr Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+            "id": "tapmad-20711",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg",
+            "group": "Cricket",
+            "name": "Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
     ]
 }
