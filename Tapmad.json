@@ -1,22 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-09 22:20:22 (BD Time)",
-    "channels_count": 2,
+    "last_updated": "2026-12-10 12:23:39 (BD Time)",
+    "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-20602",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963797071020x576.jpg",
-            "group": "Football",
-            "name": "FC Arkadag (TKM) vs Al Jazira Club (UAE) - MATCHDAY 6 - AFC Champions League Two 2026/27",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-        },
-        {
-            "id": "tapmad-20597",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963793331020x576.jpg",
-            "group": "Football",
-            "name": "Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR) - MATCHDAY 6 - AFC Champions League Two 2026/27",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+            "id": "tapmad-20711",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg",
+            "group": "Cricket",
+            "name": "Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
     ]
 }
