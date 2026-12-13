@@ -2,22 +2,16 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-13 04:38:51 (BD Time)
-#  Channels Count: 5
+#  Last Updated: 2026-12-13 15:57:28 (BD Time)
+#  Channels Count: 2
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 04:30 AM 13-12-2026
+# Last Update: 03:45 PM 13-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
-#EXTINF:-1 tvg-id="tapmad-20666" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968186541020x576.jpg" group-title="Football", Angers vs Strasbourg - MATCHDAY 14 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20665" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968097551020x576.jpg" group-title="Football", Nice vs Lens - MATCHDAY 14 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20664" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968096361020x576.jpg" group-title="Football", Brest vs Troyes - MATCHDAY 14 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20663" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968095051020x576.jpg" group-title="Football", Le Havre vs Le Mans - MATCHDAY 14 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20759" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969855451020x576.jpg" group-title="Football", Betis vs Racing Santander - MATCHDAY 16 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20715" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968851281020x576.jpg" group-title="Cricket", India vs Sri Lanka - 1st ODI - Sri Lanka Tour of India 2026
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20862" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967132361020x576.jpg" group-title="Cricket", Westside Falcons vs Victorian Royals - Group Stage - Melbourne Super League Premiers 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
