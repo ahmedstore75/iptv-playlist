@@ -1,22 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-13 15:57:28 (BD Time)",
-    "channels_count": 2,
+    "last_updated": "2026-12-14 07:45:54 (BD Time)",
+    "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-20715",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968851281020x576.jpg",
+            "id": "tapmad-20870",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967161391020x576.jpg",
             "group": "Cricket",
-            "name": "India vs Sri Lanka - 1st ODI - Sri Lanka Tour of India 2026",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        },
-        {
-            "id": "tapmad-20862",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967132361020x576.jpg",
-            "group": "Cricket",
-            "name": "Westside Falcons vs Victorian Royals - Group Stage - Melbourne Super League Premiers 2026",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+            "name": "Kerala Tigers vs Melbourne Wolves  - Group Stage - Melbourne Super League Premiers 2026",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         }
     ]
 }
