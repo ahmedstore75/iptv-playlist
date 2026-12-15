@@ -1,7 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-14 23:11:10 (BD Time)",
-    "channels_count": 0,
-    "channels": []
+    "last_updated": "2026-12-15 19:27:02 (BD Time)",
+    "channels_count": 1,
+    "channels": [
+        {
+            "id": "tapmad-20392",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972321091020x576.jpg",
+            "group": "Football",
+            "name": "Mohammedan SC Ltd vs City Club - MATCHDAY 8 - Federation Cup 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+        }
+    ]
 }
