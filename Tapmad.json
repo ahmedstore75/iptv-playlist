@@ -1,15 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-16 12:45:51 (BD Time)",
+    "last_updated": "2026-12-16 23:52:55 (BD Time)",
     "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-20906",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969008531020x576.jpg",
-            "group": "Cricket",
-            "name": "Kerala Tigers vs Westside Falcons - Group Stage - Melbourne Super League Premiers 2026",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+            "id": "tapmad-20680",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972311961020x576.jpg",
+            "group": "Football",
+            "name": "Al-Fayha vs Al-Nassr - MATCHDAY 16 - Saudi Pro League 2026/27",
+            "url": "https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         }
     ]
 }
