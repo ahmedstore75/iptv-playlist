@@ -1,22 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-17 11:37:52 (BD Time)",
-    "channels_count": 2,
+    "last_updated": "2026-12-17 18:48:20 (BD Time)",
+    "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-20712",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg",
+            "id": "tapmad-20705",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg",
             "group": "Cricket",
-            "name": "Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-            "id": "tapmad-20890",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974097711020x576.jpg",
-            "group": "Cricket",
-            "name": "MSL - Match Day 5 - Group Stage - Melbourne Super League Premiers 2026",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+            "name": "South Africa vs England - 1st Test - England Tour of South Africa 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
     ]
 }
