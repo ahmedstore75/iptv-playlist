@@ -2,14 +2,16 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-17 05:56:16 (BD Time)
-#  Channels Count: 1
+#  Last Updated: 2026-12-17 11:37:52 (BD Time)
+#  Channels Count: 2
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 05:45 AM 17-12-2026
+# Last Update: 11:30 AM 17-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
+#EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg" group-title="Cricket", Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20890" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974097711020x576.jpg" group-title="Cricket", MSL - Match Day 5 - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
