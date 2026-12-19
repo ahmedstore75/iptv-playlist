@@ -1,22 +1,29 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-19 10:52:41 (BD Time)",
-    "channels_count": 3,
+    "last_updated": "2026-12-19 16:36:35 (BD Time)",
+    "channels_count": 7,
     "channels": [
         {
-            "id": "tapmad-20712",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg",
+            "id": "tapmad-20717",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968868531020x576.jpg",
             "group": "Cricket",
-            "name": "Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27 - Server 1",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+            "name": "India vs Sri Lanka - 3rd ODI - Sri Lanka Tour of India 2026 - Server 1",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
         },
         {
-            "id": "tapmad-20712",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg",
+            "id": "tapmad-20717",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968868531020x576.jpg",
             "group": "Cricket",
-            "name": "Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27 - Server 2",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+            "name": "India vs Sri Lanka - 3rd ODI - Sri Lanka Tour of India 2026 - Server 2",
+            "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
+        },
+        {
+            "id": "tapmad-20705",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg",
+            "group": "Cricket",
+            "name": "South Africa vs England - 1st Test - England Tour of South Africa 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
         },
         {
             "id": "tapmad-21157",
@@ -24,6 +31,27 @@
             "group": "Equestrian Sports",
             "name": "World Championship Endurance Race - Match - FEI Endurance World Championships 2026",
             "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        },
+        {
+            "id": "tapmad-20820",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968944691020x576.jpg",
+            "group": "Cricket",
+            "name": "Sydney Thunder vs Sydney Sixers - Group Stage - Big Bash League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
+        },
+        {
+            "id": "tapmad-20399",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975415571020x576.jpg",
+            "group": "Football",
+            "name": "City Club vs Dhaka Wanderers Club - Round 9 - Bangladesh Football League 2026/27",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        },
+        {
+            "id": "tapmad-20397",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975414571020x576.jpg",
+            "group": "Football",
+            "name": "Abahani Ltd. Dhaka vs Mohammedan SC Ltd - Round 9 - Bangladesh Football League 2026/27",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
         }
     ]
 }
