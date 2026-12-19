@@ -1,43 +1,22 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-19 21:47:15 (BD Time)",
-    "channels_count": 5,
+    "last_updated": "2026-12-20 01:42:25 (BD Time)",
+    "channels_count": 2,
     "channels": [
         {
-            "id": "tapmad-20717",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968868531020x576.jpg",
-            "group": "Cricket",
-            "name": "India vs Sri Lanka - 3rd ODI - Sri Lanka Tour of India 2026 - Server 1",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+            "id": "tapmad-21163",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972896341020x576.jpg",
+            "group": "Mma",
+            "name": "Lapilus vs Mckee - Final - PFL 2026",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         },
         {
-            "id": "tapmad-20717",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968868531020x576.jpg",
-            "group": "Cricket",
-            "name": "India vs Sri Lanka - 3rd ODI - Sri Lanka Tour of India 2026 - Server 2",
-            "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
-        },
-        {
-            "id": "tapmad-20705",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg",
-            "group": "Cricket",
-            "name": "South Africa vs England - 1st Test - England Tour of South Africa 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        },
-        {
-            "id": "tapmad-20770",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974120191020x576.jpg",
+            "id": "tapmad-20768",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974123501020x576.jpg",
             "group": "Football",
-            "name": "Sevilla vs Racing Santander - MATCHDAY 17 - LaLiga 2026/27",
+            "name": "Osasuna vs Villarreal - MATCHDAY 17 - LaLiga 2026/27",
             "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        },
-        {
-            "id": "tapmad-20761",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974121741020x576.jpg",
-            "group": "Football",
-            "name": "Valencia vs Espanyol - MATCHDAY 17 - LaLiga 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
     ]
 }
