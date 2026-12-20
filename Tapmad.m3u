@@ -2,16 +2,16 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-20 20:18:51 (BD Time)
+#  Last Updated: 2026-12-21 00:44:50 (BD Time)
 #  Channels Count: 2
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 08:15 PM 20-12-2026
+# Last Update: 12:30 AM 21-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
-#EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg" group-title="Cricket", South Africa vs England - 1st Test - England Tour of South Africa 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20763" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974139101020x576.jpg" group-title="Football", Rayo Vallecano vs Malaga - MATCHDAY 17 - LaLiga 2026/27
+#EXTINF:-1 tvg-id="tapmad-20767" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974144741020x576.jpg" group-title="Football", Getafe vs Levante - MATCHDAY 17 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20765" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974142641020x576.jpg" group-title="Football", Alaves vs Elche - MATCHDAY 17 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
