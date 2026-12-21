@@ -1,7 +1,7 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-21 07:30:44 (BD Time)",
+    "last_updated": "2026-12-21 14:42:33 (BD Time)",
     "channels_count": 3,
     "channels": [
         {
@@ -19,11 +19,11 @@
             "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         },
         {
-            "id": "tapmad-20918",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17977949521020x576.jpg",
+            "id": "tapmad-20822",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974538771020x576.jpg",
             "group": "Cricket",
-            "name": "MSL - Matchday 8 - Group Stage - Melbourne Super League Premiers 2026",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+            "name": "Melbourne Stars vs Brisbane Heat - Group Stage - Big Bash League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
     ]
 }
