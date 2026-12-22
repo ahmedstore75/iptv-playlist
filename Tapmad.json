@@ -1,15 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-22 00:49:23 (BD Time)",
+    "last_updated": "2026-12-22 07:16:32 (BD Time)",
     "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-17100",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17921478821020x576.jpg",
-            "group": "Football",
-            "name": "Al-Ittihad vs Al-Shabab - MATCHDAY 9 - Saudi Pro League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+            "id": "tapmad-20938",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17977953411020x576.jpg",
+            "group": "Cricket",
+            "name": "MSL - Matchday 9 - Group Stage - Melbourne Super League Premiers 2026",
+            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         }
     ]
 }
