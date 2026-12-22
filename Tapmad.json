@@ -1,15 +1,22 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-22 13:53:36 (BD Time)",
-    "channels_count": 1,
+    "last_updated": "2026-12-22 21:44:21 (BD Time)",
+    "channels_count": 2,
     "channels": [
         {
-            "id": "tapmad-20823",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975646251020x576.jpg",
+            "id": "tapmad-20718",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554191020x576.jpg",
             "group": "Cricket",
-            "name": "Sydney Sixers vs Melbourne Renegades - Group Stage - Big Bash League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+            "name": "India vs Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026 - Server 1",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
+            "id": "tapmad-20718",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554191020x576.jpg",
+            "group": "Cricket",
+            "name": "India vs Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026 - Server 2",
+            "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
         }
     ]
 }
