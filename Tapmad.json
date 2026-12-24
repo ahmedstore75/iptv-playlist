@@ -1,15 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-24 07:49:05 (BD Time)",
+    "last_updated": "2026-12-24 14:39:02 (BD Time)",
     "channels_count": 1,
     "channels": [
         {
-            "id": "tapmad-20946",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17977957861020x576.jpg",
+            "id": "tapmad-20825",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979292151020x576.jpg",
             "group": "Cricket",
-            "name": "Melbourne Pirates vs Kerala Tigers - Qualifier 1 - Melbourne Super League Premiers 2026",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+            "name": "Melbourne Renegades vs Hobart Hurricanes - Group Stage - Big Bash League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         }
     ]
 }
