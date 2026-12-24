@@ -1,15 +1,7 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-24 22:18:41 (BD Time)",
-    "channels_count": 1,
-    "channels": [
-        {
-            "id": "tapmad-20719",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554981020x576.jpg",
-            "group": "Cricket",
-            "name": "India vs Sri Lanka - 2nd T20I - Sri Lanka Tour of India 2026",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-    ]
+    "last_updated": "2026-12-25 03:25:21 (BD Time)",
+    "channels_count": 0,
+    "channels": []
 }
