@@ -2,12 +2,14 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-24 03:29:22 (BD Time)
-#  Channels Count: 0
+#  Last Updated: 2026-12-24 07:49:05 (BD Time)
+#  Channels Count: 1
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 03:15 AM 24-12-2026
+# Last Update: 07:45 AM 24-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
+#EXTINF:-1 tvg-id="tapmad-20946" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17977957861020x576.jpg" group-title="Cricket", Melbourne Pirates vs Kerala Tigers - Qualifier 1 - Melbourne Super League Premiers 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
