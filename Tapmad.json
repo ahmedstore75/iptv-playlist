@@ -1,29 +1,7 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-25 14:51:38 (BD Time)",
-    "channels_count": 3,
-    "channels": [
-        {
-            "id": "tapmad-20408",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980100331020x576.jpg",
-            "group": "Football",
-            "name": "Mohammedan SC Ltd vs Chattogram City FC - Round 10 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        },
-        {
-            "id": "tapmad-20404",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980099551020x576.jpg",
-            "group": "Football",
-            "name": "Dhaka Wanderers Club vs Bangladesh Police FC - Round 10 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        },
-        {
-            "id": "tapmad-20403",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980098791020x576.jpg",
-            "group": "Football",
-            "name": "PWD Sports Club vs Bashundhara Kings - Round 10 - Bangladesh Football League 2026/27",
-            "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
-        }
-    ]
+    "last_updated": "2026-12-25 22:25:52 (BD Time)",
+    "channels_count": 0,
+    "channels": []
 }
