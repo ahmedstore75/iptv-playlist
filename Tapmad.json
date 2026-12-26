@@ -1,22 +1,43 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-26 07:41:21 (BD Time)",
-    "channels_count": 2,
+    "last_updated": "2026-12-26 14:29:22 (BD Time)",
+    "channels_count": 5,
     "channels": [
         {
-            "id": "tapmad-20713",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979320121020x576.jpg",
+            "id": "tapmad-20826",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979314621020x576.jpg",
             "group": "Cricket",
-            "name": "Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27",
+            "name": "Sydney Sixers vs Brisbane Heat - Group Stage - Big Bash League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+            "id": "tapmad-20706",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960351401020x576.jpg",
+            "group": "Cricket",
+            "name": "South Africa vs England - 2nd Test - England Tour of South Africa 2026/27",
             "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
-            "id": "tapmad-20950",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17981099401020x576.jpg",
-            "group": "Cricket",
-            "name": "MSL - Qualifier 2 - Qualifier 2 - Melbourne Super League Premiers 2026",
-            "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+            "id": "tapmad-20407",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980103241020x576.jpg",
+            "group": "Football",
+            "name": "Rahamatgonj MFS vs Fortis FC Ltd. - Round 10 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        },
+        {
+            "id": "tapmad-20406",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980102611020x576.jpg",
+            "group": "Football",
+            "name": "Fakirerpool Young Mens Club vs Brothers Union Ltd - Round 10 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        },
+        {
+            "id": "tapmad-20405",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980101961020x576.jpg",
+            "group": "Football",
+            "name": "City Club vs Abahani Ltd. Dhaka - Round 10 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         }
     ]
 }
