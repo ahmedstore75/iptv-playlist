@@ -1,14 +1,21 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2026-12-28 08:19:27 (BD Time)",
-    "channels_count": 1,
+    "last_updated": "2026-12-28 16:14:30 (BD Time)",
+    "channels_count": 2,
     "channels": [
         {
-            "id": "tapmad-20713",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979320121020x576.jpg",
+            "id": "tapmad-20706",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960351401020x576.jpg",
             "group": "Cricket",
-            "name": "Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27",
+            "name": "South Africa vs England - 2nd Test - England Tour of South Africa 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+            "id": "tapmad-20829",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979362891020x576.jpg",
+            "group": "Cricket",
+            "name": "Brisbane Heat vs Adelaide Strikers - Group Stage - Big Bash League 2026/27",
             "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         }
     ]
