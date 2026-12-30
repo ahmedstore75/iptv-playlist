@@ -2,16 +2,14 @@
 #=================================
 #  Developed by: Ahammad Ali
 #  Telegram: https://t.me/banglatvlivefree
-#  Last Updated: 2026-12-30 14:34:33 (BD Time)
-#  Channels Count: 2
+#  Last Updated: 2026-12-30 22:55:37 (BD Time)
+#  Channels Count: 1
 #=================================
 # Playlist Name: Tapmad bd
-# Last Update: 02:15 PM 30-12-2026
+# Last Update: 10:45 PM 30-12-2026
 # Telegram: https://t.me/livesportsplay
 # Owner: Albatr0sss
 # Special thanks to Shuvo vai for contributing his premium Tapmad account.
 #EXTM3U
-#EXTINF:-1 tvg-id="tapmad-20831" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17981033101020x576.jpg" group-title="Cricket", Perth Scorchers vs Sydney Thunder - Group Stage - Big Bash League 2026/27 - Server 1
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20831" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17981033101020x576.jpg" group-title="Cricket", Perth Scorchers vs Sydney Thunder - Group Stage - Big Bash League 2026/27 - Server 2
-https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-21203" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17981029811020x576.jpg" group-title="Horse Riding", Qualifer Leg - Mechelen (BEL) - Race - Longines FEI Jumping World Cup 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
