@@ -1,7 +1,43 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2027-01-01 07:34:26 (BD Time)",
-    "channels_count": 0,
-    "channels": []
+    "last_updated": "2027-01-01 15:36:45 (BD Time)",
+    "channels_count": 5,
+    "channels": [
+        {
+            "id": "tapmad-20834",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17984434731020x576.jpg",
+            "group": "Cricket",
+            "name": "Brisbane Heat vs Hobart Hurricanes - Group Stage - Big Bash League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        },
+        {
+            "id": "tapmad-21393",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987165111020x576.jpg",
+            "group": "Football",
+            "name": "Arambagh Krira Shangha vs PWD Sports Club - Round 11 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
+            "id": "tapmad-21392",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987164521020x576.jpg",
+            "group": "Football",
+            "name": "Mohammedan SC Ltd vs Brothers Union Ltd - Round 11 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
+        },
+        {
+            "id": "tapmad-21391",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987163871020x576.jpg",
+            "group": "Football",
+            "name": "Bangladesh Police FC vs Bashundhara Kings - Round 11 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+        },
+        {
+            "id": "tapmad-21390",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987163191020x576.jpg",
+            "group": "Football",
+            "name": "Fakirerpool Young Mens Club vs Chattogram City FC - Round 11 - Bangladesh Football League 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
+        }
+    ]
 }
