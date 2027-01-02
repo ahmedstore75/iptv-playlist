@@ -1,7 +1,15 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2027-01-02 11:55:04 (BD Time)",
-    "channels_count": 0,
-    "channels": []
+    "last_updated": "2027-01-02 19:27:16 (BD Time)",
+    "channels_count": 1,
+    "channels": [
+        {
+            "id": "tapmad-21369",
+            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17988503171020x576.jpg",
+            "group": "Football",
+            "name": "Rayo Vallecano vs Atletico Madrid - MATCHDAY 18 - LaLiga 2026/27",
+            "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+        }
+    ]
 }
