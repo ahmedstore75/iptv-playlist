@@ -1,15 +1,7 @@
 {
     "developer": "Ahammad Ali",
     "telegram": "https://t.me/banglatvlivefree",
-    "last_updated": "2027-01-02 00:04:02 (BD Time)",
-    "channels_count": 1,
-    "channels": [
-        {
-            "id": "tapmad-21308",
-            "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17987083061020x576.jpg",
-            "group": "Football",
-            "name": "Al Nassr vs Al Hilal - MATCHDAY 17 - Saudi Pro League 2026/27",
-            "url": "https://t-prod-bd.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-    ]
+    "last_updated": "2027-01-02 06:00:11 (BD Time)",
+    "channels_count": 0,
+    "channels": []
 }
